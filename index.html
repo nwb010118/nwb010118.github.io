@@ -3,26 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>nwb010118</title>
-  <meta name="description" content="브라우저에서 무료로 이미지 압축, PDF 변환, AI 업스케일링까지 할 수 있는 이미지 툴킷 사이트.">
+  <title>nwb010118 — 브라우저에서 처리하는 이미지·PDF 도구와 가이드</title>
+  <meta name="description" content="이미지 압축(목표 용량 맞추기), 아이폰 HEIC 변환, PDF 합치기·용량 줄이기, AI 업스케일링을 서버 업로드 없이 브라우저에서 처리하는 image-toolbox와, 직접 측정한 결과로 정리한 이미지·PDF 가이드를 모아둔 개인 사이트입니다.">
   <meta name="naver-site-verification" content="db6167f879ea5a150ca2a9215fd3e5ec0aed5686" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://nwb010118.github.io/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3608292673018037"
      crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "nwb010118",
+    "url": "https://nwb010118.github.io/",
+    "inLanguage": "ko"
+  }
+  </script>
   <style>
-    body { font-family: -apple-system, sans-serif; max-width: 640px; margin: 80px auto; padding: 0 20px; color: #1d1d1f; }
-    h1 { font-size: 24px; }
-    ul { line-height: 2; }
-    a { color: #0071e3; text-decoration: none; }
+    :root { --text: #1d1d1f; --muted: #5f6368; --line: #e3e5e4; --accent: #116b5d; --bg: #ffffff; --card: #f5f6f5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #e8eaed; --muted: #a8adb3; --line: #2f3432; --accent: #5fc4b1; --bg: #121413; --card: #1b1f1d; }
+    }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; color: var(--text); background: var(--bg); line-height: 1.75; word-break: keep-all; }
+    h1 { font-size: 26px; line-height: 1.4; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+    h3 { font-size: 17px; margin: 20px 0 6px; }
+    p { margin: 0 0 14px; }
+    a { color: var(--accent); }
+    .lead { color: var(--muted); font-size: 17px; }
+    .tools { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 16px 0; }
+    .tool { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+    .tool h3 { margin-top: 0; }
+    .tool p { font-size: 15px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin: 0 0 14px; }
+    li { margin-bottom: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 16px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .note { font-size: 14px; color: var(--muted); }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
   </style>
 </head>
 <body>
-  <h1>nwb010118</h1>
-  <p>안녕하세요, nwb010118입니다. 이 도메인은 제가 취미 삼아 만든 작은 웹 프로젝트들을 모아두는 공간입니다.</p>
-  <p>평소 온라인에서 이미지나 PDF를 다루는 도구를 찾아보면, 광고가 화면을 가득 채우거나 회원가입을 요구하는 경우가 많았습니다. 정작 필요한 건 파일 하나 빠르게 처리하는 것뿐인데 말이죠. 그래서 제가 직접 쓰고 싶은 수준으로 간단하고 빠른 도구를 만들어보기 시작했습니다.</p>
-  <p>지금은 이미지 압축·PDF 변환·AI 업스케일링을 다루는 image-toolbox를 운영하고 있습니다. 혼자 만들고 관리하는 프로젝트라 기능이 많지는 않지만, 필요한 순간에 방해받지 않고 쓸 수 있게 만드는 것을 목표로 하고 있습니다.</p>
-  <ul>
-    <li><a href="/image-toolbox/">이미지 압축 · PDF 변환 도구</a></li>
-  </ul>
+  <main>
+    <h1>파일 하나 빨리 처리하고 싶을 때 쓰는 이미지·PDF 도구</h1>
+    <p class="lead">안녕하세요, nwb010118입니다. 이 사이트는 제가 혼자 만들고 운영하는 이미지·PDF 도구 <a href="/image-toolbox/">image-toolbox</a>와, 도구를 만들며 직접 측정하고 정리한 가이드를 모아두는 곳입니다.</p>
+
+    <p>만든 계기는 단순했습니다. 관공서 서류나 채용 사이트에 "사진은 200KB 이하"라는 조건이 붙으면, 대부분의 온라인 압축 사이트는 품질 슬라이더를 여러 번 바꿔 보게 하거나, 파일을 서버에 올려야 하거나, 광고가 화면을 가립니다. 신분증이나 계약서 사진을 모르는 서버에 올리는 것도 꺼려졌습니다. 그래서 <strong>파일을 서버로 보내지 않고 브라우저 안에서 끝나는 도구</strong>를 직접 만들기 시작했습니다.</p>
+
+    <h2>지금 쓸 수 있는 도구</h2>
+    <div class="tools">
+      <div class="tool">
+        <h3><a href="/image-toolbox/">이미지 압축·변환</a></h3>
+        <p>원하는 용량(예: 200KB)을 입력하면 품질과 크기를 자동으로 조절해 맞춥니다. JPG·PNG·WebP·AVIF 변환, 아이폰 HEIC 입력, 용도별 규격 프리셋, 최대 10장 한 번에 처리.</p>
+      </div>
+      <div class="tool">
+        <h3><a href="/image-toolbox/pdf.html">PDF 도구</a></h3>
+        <p>사진 여러 장을 PDF로 묶기, PDF 여러 개 합치기(최대 10개), 스캔 PDF 용량 줄이기, PDF를 이미지·Word·PPT로 변환.</p>
+      </div>
+      <div class="tool">
+        <h3><a href="/image-toolbox/upscale.html">AI 업스케일링</a></h3>
+        <p>작은 사진을 2배·4배로 키웁니다. 브라우저 안에서 작은 AI 모델로 처리하기 때문에 가로세로 1000px 이하 이미지만 지원합니다.</p>
+      </div>
+    </div>
+    <p class="note">영어 버전도 있습니다: <a href="/image-toolbox/en/index.html" lang="en">Image Toolbox (English)</a></p>
+
+    <h2>상황별로 먼저 읽어볼 글</h2>
+    <table>
+      <thead><tr><th>이럴 때</th><th>읽어볼 글</th></tr></thead>
+      <tbody>
+        <tr><td>증명사진·서류 사진 용량 제한에 걸렸을 때</td><td><a href="/image-toolbox/photo-id-resize.html">증명사진 규격·용량 맞추기</a></td></tr>
+        <tr><td>아이폰 사진(HEIC)이 업로드되지 않을 때</td><td><a href="/image-toolbox/iphone-heic-photo-guide.html">아이폰 HEIC 사진 변환 가이드</a></td></tr>
+        <tr><td>메일 첨부 용량을 넘겼을 때</td><td><a href="/image-toolbox/email-attachment-size.html">메일 첨부 용량 제한 정리</a></td></tr>
+        <tr><td>스캔한 PDF가 너무 무거울 때</td><td><a href="/image-toolbox/pdf-file-size-reduction.html">PDF 용량 줄이기</a></td></tr>
+        <tr><td>PDF 여러 개를 한 파일로 내야 할 때</td><td><a href="/image-toolbox/pdf-merge-multiple-files.html">PDF 여러 개 합치기</a></td></tr>
+        <tr><td>JPG·PNG·WebP 중 무엇을 쓸지 고민될 때</td><td><a href="/image-toolbox/image-format-comparison.html">이미지 형식 비교</a></td></tr>
+        <tr><td>AI 업스케일링이 어디까지 되는지 궁금할 때</td><td><a href="/image-toolbox/ai-upscaling-limits.html">AI 업스케일링의 한계</a></td></tr>
+        <tr><td>카카오톡으로 보낸 사진이 흐려질 때</td><td><a href="/image-toolbox/kakao-photo-quality.html">카카오톡 사진 화질 유지하기</a></td></tr>
+      </tbody>
+    </table>
+    <p>전체 글 목록은 <a href="/image-toolbox/guide.html">가이드 모음</a>에 있습니다.</p>
+
+    <h2>숫자는 직접 재서 씁니다</h2>
+    <p>가이드와 도구 설명에 나오는 수치는 제가 만든 테스트 이미지와 PDF로 이 도구를 직접 돌려서 얻은 값입니다. 예를 들어 1.0MB짜리 노을 사진을 목표 200KB로 압축하면 154.9KB(품질 75%)가 나왔고, 3.3MB짜리 스캔형 PDF는 약 484KB로 줄었습니다. 반대로 글자 위주의 PDF는 용량 줄이기를 하면 14.5KB에서 298KB로 오히려 커졌는데, 이런 경우도 숨기지 않고 도구 화면에 경고를 띄우도록 만들었습니다.</p>
+    <p>테스트 이미지는 실제 사진과 다르기 때문에, 여러분의 파일에서는 결과가 달라질 수 있습니다. 측정 방법과 형식별 비교는 <a href="/image-toolbox/benchmark.html">압축률 측정 결과</a>에 정리해 두었습니다.</p>
+
+    <h2>파일이 정말 업로드되지 않나요?</h2>
+    <p>압축·변환·업스케일링은 모두 여러분의 브라우저 안에서 계산됩니다. 도구 화면에는 페이지가 바깥으로 보낸 파일 데이터를 세는 업로드 카운터가 있어서, 작업 중에 숫자가 0에서 움직이지 않는지 직접 확인할 수 있습니다. 다만 이 카운터는 브라우저의 일반적인 전송 방식만 세는 확인 도구이지, 모든 경로를 증명하는 장치는 아닙니다. 더 확실히 보고 싶다면 브라우저 개발자 도구의 네트워크 탭을 함께 열어 보시면 됩니다. 자세한 내용은 <a href="/image-toolbox/privacy.html">개인정보처리방침</a>에 적어 두었습니다.</p>
+
+    <h2>할 수 없는 것도 적어 둡니다</h2>
+    <ul>
+      <li>업스케일링은 가로세로 1000px 이하 이미지만 가능하고, 서버형 서비스보다 결과가 약합니다.</li>
+      <li>PDF를 Word·Excel로 바꿀 때는 글자만 옮겨지고, 스캔본의 글자 인식(OCR)이나 표 구조 복원은 되지 않습니다.</li>
+      <li>PDF 용량 줄이기는 각 페이지를 이미지로 바꾸기 때문에, 줄인 뒤에는 글자를 선택하거나 검색할 수 없습니다.</li>
+      <li>암호가 걸린 PDF는 합칠 수 없고, 이미지는 파일당 20MB까지 처리합니다.</li>
+    </ul>
+
+    <h2>최근 업데이트</h2>
+    <ul>
+      <li><strong>2026-10-01</strong> 목표 용량 맞추기, PNG 색 수 줄이기, MozJPEG·AVIF 인코더, 아이폰 HEIC 입력, PDF 합치기·용량 줄이기, 업로드 카운터, 오프라인 사용 추가. 영어 가이드 4편 공개.</li>
+      <li><strong>2026-09-30</strong> 도구 페이지 영어 버전 공개.</li>
+      <li><strong>2026-09-28</strong> 다크 모드 지원, PDF 가이드 2편 추가, 압축률 측정 스크립트 공개.</li>
+      <li><strong>2026-09-19</strong> 가이드 16편 내용 보강.</li>
+      <li><strong>2026-08-10</strong> image-toolbox 첫 공개.</li>
+    </ul>
+
+    <h2>운영자와 연락처</h2>
+    <p>image-toolbox는 한 사람이 기획·개발·글쓰기를 모두 하는 개인 프로젝트입니다. 버그나 필요한 기능이 있으면 <a href="/image-toolbox/contact.html">문의 페이지</a>로 알려 주세요. 보내주신 내용은 모두 읽고, 고칠 수 있는 것은 업데이트 기록에 남기겠습니다. 운영 원칙은 <a href="/image-toolbox/about.html">서비스 소개</a>에서 더 자세히 볼 수 있습니다.</p>
+  </main>
+  <footer>
+    nwb010118 · <a href="/image-toolbox/about.html">서비스 소개</a> · <a href="/image-toolbox/contact.html">문의</a> · <a href="/image-toolbox/privacy.html">개인정보처리방침</a>
+  </footer>
 </body>
 </html>
